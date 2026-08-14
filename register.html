@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block title %}
+Register
+{% endblock %}
+
+{% block content %}
+
+<div class="auth-card card shadow-sm mx-auto">
+
+    <div class="card-header text-center">
+
+        <h3>
+            Create Account
+        </h3>
+
+        <p class="text-muted">
+            New accounts are normal users.
+        </p>
+
+    </div>
+
+    <div class="card-body">
+
+        <form method="POST">
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Username
+                </label>
+
+                <input
+                    type="text"
+                    name="username"
+                    class="form-control"
+                    minlength="3"
+                    required
+                >
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    name="password"
+                    class="form-control"
+                    minlength="6"
+                    required
+                >
+
+            </div>
+
+            <button
+                type="submit"
+                class="btn btn-success w-100"
+            >
+                Register
+            </button>
+
+        </form>
+
+        <p class="text-center mt-3">
+
+            Already registered?
+
+            <a href="{{ url_for('login') }}">
+                Login
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+{% endblock %}
